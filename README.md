@@ -17,11 +17,7 @@ Production-Grade Mini Support System built with Node.js, TypeScript, PostgreSQL,
 - **Modern UI**: SvelteKit frontend with auto-scroll, typing indicators, and real-time escalation status.
 - **Production-Ready**: Clean architecture with separated services and robust error handling.
 
-## Architecture
 
-```
-Frontend (SvelteKit) → Backend API (Express) → PostgreSQL + Redis → Anthropic Claude → Escalation Queue
-```
 
 ### Key Concepts
 
